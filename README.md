@@ -28,8 +28,8 @@ Claude, HTML, CSS, JavaScript and GitHub Pages.
 
 ## Team — China
 
-- Builder: Paulius Valantinas
-- Co-builder : Giorgi Gvantseladze
-- Product lead:Otilija Valaityte
-- Researcher: Liepa Narauskaite
-- Tester and video lead: Alvyra Stakyte and Giorgi Gvantseladze
+- Builder: Paulius
+- Co-builder : Giorgi 
+- Product lead: Otilija
+- Researcher: Liepa
+- Tester and video lead: Alvyra and Giorgi
