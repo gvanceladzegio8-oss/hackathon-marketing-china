@@ -33,5 +33,3 @@ Claude, HTML, CSS, JavaScript and GitHub Pages.
 - Product lead:Otilija Valaityte
 - Researcher: Liepa Narauskaite
 - Tester and video lead: Alvyra Stakyte and Giorgi Gvantseladze
-
-All demonstration data in this app is invented example data. The compliance checker does not guarantee legal compliance.
