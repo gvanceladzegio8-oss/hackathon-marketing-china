@@ -13,8 +13,6 @@ Brands, marketing teams and content creators collaborating on paid advertisement
 
 Brands work with dozens of creators but struggle to ensure that paid posts are correctly labelled as advertisements. This creates legal and reputational risks for companies.
 
-Evidence: [Insert our researcher's real fact or interview quote.]
-
 ## What the app does
 
 - Main feature: Creators submit advertisements for review. A red, yellow and green system identifies potential compliance issues and provides feedback.
@@ -30,9 +28,10 @@ Claude, HTML, CSS, JavaScript and GitHub Pages.
 
 ## Team — China
 
-- Builder:
-- Product lead:
-- Researcher:
-- Tester and video lead:
+- Builder: Paulius Valantinas
+- Co-builder : Giorgi Gvantseladze
+- Product lead:Otilija Valaityte
+- Researcher: Liepa Narauskaite
+- Tester and video lead: Alvyra Stakyte and Giorgi Gvantseladze
 
 All demonstration data in this app is invented example data. The compliance checker does not guarantee legal compliance.
